@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Modelos entrenados (pesados, se regeneran con train_pipeline.py)
+outputs/models/*.pkl
+
+# Salidas de simulación (se regeneran corriendo main.py)
+outputs/ratings/elo_simulation.csv
+outputs/predictions/*.csv
+outputs/decision_tree_leaves.csv
+
+# Datos procesados intermedios (se regeneran desde data/raw)
+data/processed/
+data/external/
+
+# Entornos / editores
+.vscode/settings.json
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
