@@ -121,10 +121,10 @@ Python · pandas · scikit-learn · XGBoost · questionary · joblib
 
 ## 📢 Sobre este proyecto en LinkedIn
 
-Este proyecto se cuenta en dos posteos en LinkedIn: uno general (de qué se trata y qué se aprendió) y uno técnico (feature engineering y entrenamiento). El guion, los apuntes técnicos y los gráficos usados están en [`docs/linkedin/`](docs/linkedin/).
+Este proyecto se cuenta en dos posteos en LinkedIn: uno general (de qué se trata y qué se aprendió) y uno técnico (feature engineering y entrenamiento). 
 
 ## 🚀 Posibles próximos pasos
 
 - Interfaz web (Flask) sobre este mismo motor de predicción
-- Ensemble/votación combinando los 4 modelos en una sola predicción
 - Ampliar el dataset histórico con más torneos
+- EDA con el csv de salida
